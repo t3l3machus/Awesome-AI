@@ -92,3 +92,6 @@ Link: https://www.pagelines.com
 
 31. Image enhancer & upscaler
 Link: https://letsenhance.io/
+
+32. Kling AI: Generate cinematic videos, multi-shot storyboards, motion-controlled clips, and 4K images with web studio, open-source Agent Skills, and remote OAuth 2.1 MCP support.
+Link: https://kling.ai/
