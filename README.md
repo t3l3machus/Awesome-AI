@@ -1,3 +1,7 @@
+
+
+ToHD: AI video upscaling in your browser, with optional cloud processing.
+Link: https://tohd.video/
 # Awesome-AI
 
 1. ChatGPT: ChatGPT is a powerful AI bot that engages in human-like dialogue based on a prompt.
